@@ -707,6 +707,9 @@ class TuyaPlugin(BasePlugin):
                 monitor.poll(timeout=1.0)
             except Exception as e:
                 Logger.err(f"Tuya monitor error: {e}", LoggerType.PLUGINS)
+                if "RPC connection closed" in str(e):
+                    break
+                self._stop_event.wait(0.5)
         monitor.stop()
         self._monitor = None
         Logger.debug("Tuya event monitor stopped", LoggerType.PLUGINS)
