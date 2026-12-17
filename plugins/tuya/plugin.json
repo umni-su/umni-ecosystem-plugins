@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "tuya",
+  "display_name": "Tuya",
+  "version": "1.0.0",
+  "description": "Tuya integration for UMNI Server",
+  "author": "Mikhail Sazanov",
+  "url": "https://sazanof.ru",
+  "entrypoint": "tuya_plugin.py:TuyaPlugin",
+  "api_version": 1,
+  "requirements": "requirements.txt",
+  "tags": ["integration", "tuya"]
+}

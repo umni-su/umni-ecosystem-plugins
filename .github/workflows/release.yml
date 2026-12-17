@@ -1,0 +1,56 @@
+name: Release plugin
+
+on:
+  push:
+    tags:
+      - "*-v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Parse tag and build archive
+        id: build
+        shell: bash
+        run: |
+          set -euo pipefail
+          TAG="${GITHUB_REF_NAME}"
+          PLUGIN_ID="${TAG%%-v*}"
+          VERSION="${TAG##*-v}"
+          echo "plugin_id=$PLUGIN_ID" >> "$GITHUB_OUTPUT"
+          python scripts/release_plugin.py "$PLUGIN_ID" --version "$VERSION" --github-output
+          cp index.json "$RUNNER_TEMP/index.json"
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*.zip
+          generate_release_notes: true
+
+      - name: Commit updated index.json to main
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch origin main
+          git checkout main
+          cp "$RUNNER_TEMP/index.json" index.json
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add index.json
+          if git diff --cached --quiet; then
+            echo "index.json already up to date"
+          else
+            git commit -m "chore(catalog): release ${{ steps.build.outputs.plugin_id }} v${{ steps.build.outputs.version }}"
+            git push origin main
+          fi

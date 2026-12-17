@@ -1,0 +1,51 @@
+# Translations template for PROJECT.
+# Copyright (C) 2025 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2025.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-09-06 14:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../tuya_plugin.py:94
+msgid "Region"
+msgstr ""
+
+#: ../tuya_plugin.py:102
+msgid "API key"
+msgstr ""
+
+#: ../tuya_plugin.py:110
+msgid "API secret"
+msgstr ""
+
+#: ../tuya_plugin.py:114
+msgid "Poll interval (seconds)"
+msgstr ""
+
+#: ../tuya_plugin.py:118
+msgid "Sensors sync interval (seconds)"
+msgstr ""
+
+#: ../tuya_plugin.py:124
+msgid "LAN scan timeout (seconds)"
+msgstr ""
+
+#: ../tuya_plugin.py:128
+msgid "Include child devices in scan"
+msgstr ""
+
+#: ../tuya_plugin.py:133
+msgid "Battery cloud poll interval (seconds)"
+msgstr ""
+
+#: ../tuya_plugin.py:137
+msgid "Instant events (LAN event monitor)"
+msgstr ""

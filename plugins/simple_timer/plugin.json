@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "id": "simple_timer",
+  "display_name": "Simple Timer",
+  "version": "0.1.0",
+  "description": "Simple timer plugin",
+  "author": "Mikhail Sazanov",
+  "url": "https://sazanof.ru",
+  "entrypoint": "simple_timer_plugin.py:SimpleTimerPlugin",
+  "api_version": 1,
+  "tags": ["example"]
+}
