@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "tuya",
   "display_name": "Tuya",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Tuya integration for UMNI Server",
   "author": "Mikhail Sazanov",
   "url": "https://sazanof.ru",
