@@ -57,13 +57,13 @@
           "api_version": 1,
           "min_ecosystem_version": null,
           "download_url": "https://github.com/umni-su/umni-ecosystem-plugins/releases/download/tuya-v1.0.1/tuya-1.0.1.zip",
-          "sha256": "e39843746c89845c2e069294620bf61bb6db3e3a54c2f3d4ca7b54a8fa8137b0",
-          "size": 73090,
-          "published_at": "2026-12-17T17:07:39.167875+00:00",
-          "changelog": "Остановка LAN-монитора при закрытии RPC"
+          "sha256": "90e5be4f77818dbbe63bed8c6eb398b581125ffb06113f7122a3a4080ffb2c7f",
+          "size": 72879,
+          "published_at": "2026-12-17T17:08:20.022570+00:00",
+          "changelog": "Версия 1.0.1"
         }
       ]
     }
   ],
-  "generated_at": "2026-12-17T17:07:39.154647+00:00"
+  "generated_at": "2026-12-17T17:08:20.022351+00:00"
 }
