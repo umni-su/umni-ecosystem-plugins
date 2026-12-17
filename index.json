@@ -47,13 +47,13 @@
           "api_version": 1,
           "min_ecosystem_version": null,
           "download_url": "https://github.com/umni-su/umni-ecosystem-plugins/releases/download/tuya-v1.0.0/tuya-1.0.0.zip",
-          "sha256": "dbb3f49303a58cb9b9243e173fd63e60642a8987f23544dc5f4221f55ab63789",
-          "size": 73064,
-          "published_at": "2026-12-17T16:00:28.684788+00:00",
+          "sha256": "3727b07f7294a1b2ef0551a75a0db621a257062b438b6bce4a32db69cd0f2ba6",
+          "size": 72829,
+          "published_at": "2026-12-17T16:16:45.979174+00:00",
           "changelog": "Версия 1.0.0"
         }
       ]
     }
   ],
-  "generated_at": "2026-12-17T16:00:28.672219+00:00"
+  "generated_at": "2026-12-17T16:16:45.978873+00:00"
 }
