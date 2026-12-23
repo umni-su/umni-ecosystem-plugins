@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "id": "tasmota",
+  "display_name": "Tasmota",
+  "version": "0.1.0",
+  "description": "Tasmota HTTP API integration for UMNI Server (no MQTT)",
+  "author": "Mikhail Sazanov",
+  "url": "https://sazanof.ru",
+  "entrypoint": "tasmota_plugin.py:TasmotaPlugin",
+  "api_version": 1,
+  "tags": ["integration", "tasmota"]
+}

@@ -1,0 +1,431 @@
+# English translations for Tasmota plugin.
+# Copyright (C) 2026 Mikhail Sazanov
+# This file is distributed under the same license as the project.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: tasmota 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 18:17+0300\n"
+"PO-Revision-Date: 2026-12-23 17:58+0300\n"
+"Last-Translator: Mikhail Sazanov\n"
+"Language: en\n"
+"Language-Team: en\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: tasmota_plugin.py:58
+msgid "Poll interval (seconds)"
+msgstr "Poll interval (seconds)"
+
+#: tasmota_plugin.py:59
+msgid "How often to read Status 0 from registered devices"
+msgstr "How often to read Status 0 from registered devices"
+
+#: tasmota_plugin.py:65
+msgid "HTTP timeout (seconds)"
+msgstr "HTTP timeout (seconds)"
+
+#: tasmota_plugin.py:66
+msgid "Timeout for a request to a single Tasmota device"
+msgstr "Timeout for a request to a single Tasmota device"
+
+#: tasmota_plugin.py:72
+msgid "Failures before offline"
+msgstr "Failures before offline"
+
+#: tasmota_plugin.py:73
+msgid "Consecutive failed polls before marking the device offline"
+msgstr "Consecutive failed polls before marking the device offline"
+
+#: tasmota_plugin.py:77
+msgid "Scan subnets"
+msgstr "Scan subnets"
+
+#: tasmota_plugin.py:79
+msgid "Comma-separated CIDR (e.g. 192.168.1.0/24). Empty — local /24 subnet"
+msgstr "Comma-separated CIDR (e.g. 192.168.1.0/24). Empty — local /24 subnet"
+
+#: tasmota_plugin.py:84
+msgid "Scan ports"
+msgstr "Scan ports"
+
+#: tasmota_plugin.py:85
+msgid "Comma-separated HTTP ports; default 80"
+msgstr "Comma-separated HTTP ports; default 80"
+
+#: tasmota_plugin.py:91
+msgid "Scan workers"
+msgstr "Scan workers"
+
+#: tasmota_plugin.py:92
+msgid "Number of parallel HTTP probes during network scan"
+msgstr "Number of parallel HTTP probes during network scan"
+
+#: tasmota_plugin.py:98
+msgid "Scan timeout (seconds)"
+msgstr "Scan timeout (seconds)"
+
+#: tasmota_plugin.py:99
+msgid "HTTP probe timeout for a single address during scan"
+msgstr "HTTP probe timeout for a single address during scan"
+
+#: tasmota_plugin.py:105
+msgid "Max hosts per scan"
+msgstr "Max hosts per scan"
+
+#: tasmota_plugin.py:106
+msgid "Protection against scanning too large subnets at once"
+msgstr "Protection against scanning too large subnets at once"
+
+#: tasmota_plugin.py:110
+msgid "Web username"
+msgstr "Web username"
+
+#: tasmota_plugin.py:111
+msgid "Tasmota web interface username (default admin)"
+msgstr "Tasmota web interface username (default admin)"
+
+#: tasmota_plugin.py:115
+msgid "Web password"
+msgstr "Web password"
+
+#: tasmota_plugin.py:116
+msgid "Tasmota WebPassword; leave empty if no password is set"
+msgstr "Tasmota WebPassword; leave empty if no password is set"
+
+#: tasmota_plugin.py:160
+#, python-brace-format
+msgid "Tasmota plugin {name} stopped"
+msgstr "Tasmota plugin {name} stopped"
+
+#: tasmota_plugin.py:198
+#, python-brace-format
+msgid "Tasmota set_sensor_value skipped (dev={external_id}): no ip"
+msgstr "Tasmota set_sensor_value skipped (dev={external_id}): no ip"
+
+#: tasmota_plugin.py:216
+#, python-brace-format
+msgid "Tasmota command encode failed (dev={external_id}, cap={capability}): {error}"
+msgstr "Tasmota command encode failed (dev={external_id}, cap={capability}): {error}"
+
+#: tasmota_plugin.py:231
+#, python-brace-format
+msgid "Tasmota command failed (dev={external_id}, ip={ip}, cmd={command!r}): {error}"
+msgstr "Tasmota command failed (dev={external_id}, ip={ip}, cmd={command!r}): {error}"
+
+#: tasmota_plugin.py:246
+#, python-brace-format
+msgid "Tasmota command warning (dev={external_id}, cmd={command!r}): {warning}"
+msgstr "Tasmota command warning (dev={external_id}, cmd={command!r}): {warning}"
+
+#: tasmota_plugin.py:268
+#, python-brace-format
+msgid "Tasmota post-command status failed (dev={external_id}): {error}"
+msgstr "Tasmota post-command status failed (dev={external_id}): {error}"
+
+#: tasmota_plugin.py:284
+#, python-brace-format
+msgid "Tasmota optimistic value update failed (dev={external_id}): {error}"
+msgstr "Tasmota optimistic value update failed (dev={external_id}): {error}"
+
+#: tasmota_plugin.py:352
+#, python-brace-format
+msgid "Tasmota cleanup_sensors failed (dev={external_id}): {error}"
+msgstr "Tasmota cleanup_sensors failed (dev={external_id}): {error}"
+
+#: tasmota_plugin.py:373
+#, python-brace-format
+msgid "Tasmota poll error: {error}"
+msgstr "Tasmota poll error: {error}"
+
+#: tasmota_plugin.py:378
+msgid "Tasmota poll worker stopped"
+msgstr "Tasmota poll worker stopped"
+
+#: tasmota_plugin.py:392
+#, python-brace-format
+msgid "Tasmota poll device error (dev={external_id}): {error}"
+msgstr "Tasmota poll device error (dev={external_id}): {error}"
+
+#: tasmota_plugin.py:477
+#, python-brace-format
+msgid "Tasmota meta update failed (dev={external_id}): {error}"
+msgstr "Tasmota meta update failed (dev={external_id}): {error}"
+
+#: tasmota_plugin.py:505
+#, python-brace-format
+msgid "Tasmota network interface save failed (dev={external_id}): {error}"
+msgstr "Tasmota network interface save failed (dev={external_id}): {error}"
+
+#: tasmota_plugin.py:538
+#, python-brace-format
+msgid "Tasmota upsert_sensor failed (dev={external_id}, cap={capability}): {error}"
+msgstr "Tasmota upsert_sensor failed (dev={external_id}, cap={capability}): {error}"
+
+#: tasmota_plugin.py:565
+#, python-brace-format
+msgid "Tasmota update_sensor_value failed (dev={external_id}, cap={capability}): {error}"
+msgstr "Tasmota update_sensor_value failed (dev={external_id}, cap={capability}): {error}"
+
+#: tasmota_plugin.py:598
+#, python-brace-format
+msgid "Tasmota status failed (ip={ip}:{port}): {error}"
+msgstr "Tasmota status failed (ip={ip}:{port}): {error}"
+
+#: tasmota_plugin.py:633
+#, python-brace-format
+msgid "Tasmota rediscovery failed (dev={external_id}): {error}"
+msgstr "Tasmota rediscovery failed (dev={external_id}): {error}"
+
+#: tasmota_plugin.py:654
+#, python-brace-format
+msgid "Tasmota set_online failed (dev={external_id}): {error}"
+msgstr "Tasmota set_online failed (dev={external_id}): {error}"
+
+#: tasmota_plugin.py:668
+#, python-brace-format
+msgid "Tasmota poll failed (dev={external_id}, attempts={attempts})"
+msgstr "Tasmota poll failed (dev={external_id}, attempts={attempts})"
+
+#: tasmota_plugin.py:681
+#, python-brace-format
+msgid "Tasmota set_offline failed (dev={external_id}): {error}"
+msgstr "Tasmota set_offline failed (dev={external_id}): {error}"
+
+#: tasmota_plugin.py:689
+#, python-brace-format
+msgid "Tasmota offline (dev={external_id}, attempts={attempts})"
+msgstr "Tasmota offline (dev={external_id}, attempts={attempts})"
+
+#: classes/tasmota_client.py:102
+#, python-brace-format
+msgid "HTTP {code}: authorization failed"
+msgstr "HTTP {code}: authorization failed"
+
+#: classes/tasmota_client.py:104
+#, python-brace-format
+msgid "HTTP {code}"
+msgstr "HTTP {code}"
+
+#: classes/tasmota_client.py:114
+msgid "empty response"
+msgstr "empty response"
+
+#: classes/tasmota_client.py:120
+msgid "response is not a JSON object"
+msgstr "response is not a JSON object"
+
+#: classes/tasmota_client.py:144
+#, python-brace-format
+msgid "invalid JSON response: {text!r}"
+msgstr "invalid JSON response: {text!r}"
+
+#: classes/tasmota_discovery.py:81
+msgid "Could not determine local subnet; set scan_subnets"
+msgstr "Could not determine local subnet; set scan_subnets"
+
+#: classes/tasmota_discovery.py:90
+#, python-brace-format
+msgid "Invalid subnet {subnet}: {error}"
+msgstr "Invalid subnet {subnet}: {error}"
+
+#: classes/tasmota_discovery.py:94
+#, python-brace-format
+msgid "Only IPv4 is supported: {subnet}"
+msgstr "Only IPv4 is supported: {subnet}"
+
+#: classes/tasmota_discovery.py:110
+#, python-brace-format
+msgid "Invalid port {port}"
+msgstr "Invalid port {port}"
+
+#: classes/tasmota_discovery.py:112
+#, python-brace-format
+msgid "Port out of range: {port}"
+msgstr "Port out of range: {port}"
+
+#: classes/tasmota_discovery.py:129
+#, python-brace-format
+msgid "Scan range is too large (> {max_hosts} addresses); specify narrower scan_subnets"
+msgstr "Scan range is too large (> {max_hosts} addresses); specify narrower scan_subnets"
+
+#: classes/tasmota_discovery.py:219
+#, python-brace-format
+msgid "Tasmota {mac}"
+msgstr "Tasmota {mac}"
+
+#: classes/tasmota_discovery.py:250
+#, python-brace-format
+msgid "Tasmota scanned {targets} targets, found {found} devices"
+msgstr "Tasmota scanned {targets} targets, found {found} devices"
+
+#: classes/tasmota_mapper.py:103 classes/tasmota_mapper.py:104
+msgid "Temperature"
+msgstr "Temperature"
+
+#: classes/tasmota_mapper.py:105
+msgid "Dew Point"
+msgstr "Dew Point"
+
+#: classes/tasmota_mapper.py:106
+msgid "Humidity"
+msgstr "Humidity"
+
+#: classes/tasmota_mapper.py:107
+msgid "Pressure"
+msgstr "Pressure"
+
+#: classes/tasmota_mapper.py:108
+msgid "Pressure 2"
+msgstr "Pressure 2"
+
+#: classes/tasmota_mapper.py:109
+msgid "Illuminance"
+msgstr "Illuminance"
+
+#: classes/tasmota_mapper.py:110
+msgid "Lux"
+msgstr "Lux"
+
+#: classes/tasmota_mapper.py:111
+msgid "CO2"
+msgstr "CO2"
+
+#: classes/tasmota_mapper.py:112
+msgid "eCO2"
+msgstr "eCO2"
+
+#: classes/tasmota_mapper.py:113 classes/tasmota_mapper.py:114
+msgid "Battery"
+msgstr "Battery"
+
+#: classes/tasmota_mapper.py:115
+msgid "Voltage"
+msgstr "Voltage"
+
+#: classes/tasmota_mapper.py:116
+msgid "Current"
+msgstr "Current"
+
+#: classes/tasmota_mapper.py:117
+msgid "Power"
+msgstr "Power"
+
+#: classes/tasmota_mapper.py:118
+msgid "Total"
+msgstr "Total"
+
+#: classes/tasmota_mapper.py:119
+msgid "Today"
+msgstr "Today"
+
+#: classes/tasmota_mapper.py:120
+msgid "Yesterday"
+msgstr "Yesterday"
+
+#: classes/tasmota_mapper.py:121 classes/tasmota_mapper.py:231
+msgid "Energy"
+msgstr "Energy"
+
+#: classes/tasmota_mapper.py:122
+msgid "Frequency"
+msgstr "Frequency"
+
+#: classes/tasmota_mapper.py:123
+msgid "Apparent Power"
+msgstr "Apparent Power"
+
+#: classes/tasmota_mapper.py:124
+msgid "Reactive Power"
+msgstr "Reactive Power"
+
+#: classes/tasmota_mapper.py:125
+msgid "Reactive Energy"
+msgstr "Reactive Energy"
+
+#: classes/tasmota_mapper.py:126
+msgid "Factor"
+msgstr "Factor"
+
+#: classes/tasmota_mapper.py:127
+msgid "PM1"
+msgstr "PM1"
+
+#: classes/tasmota_mapper.py:128
+msgid "PM2.5"
+msgstr "PM2.5"
+
+#: classes/tasmota_mapper.py:129
+msgid "PM10"
+msgstr "PM10"
+
+#: classes/tasmota_mapper.py:130
+msgid "UV Index"
+msgstr "UV Index"
+
+#: classes/tasmota_mapper.py:131
+msgid "UV Level"
+msgstr "UV Level"
+
+#: classes/tasmota_mapper.py:132
+msgid "Position"
+msgstr "Position"
+
+#: classes/tasmota_mapper.py:133
+msgid "Direction"
+msgstr "Direction"
+
+#: classes/tasmota_mapper.py:289
+#, python-brace-format
+msgid "Not a number: {value!r}"
+msgstr "Not a number: {value!r}"
+
+#: classes/tasmota_mapper.py:350
+#, python-brace-format
+msgid "Relay {index}"
+msgstr "Relay {index}"
+
+#: classes/tasmota_mapper.py:361
+msgid "Relay"
+msgstr "Relay"
+
+#: classes/tasmota_mapper.py:372
+msgid "Brightness"
+msgstr "Brightness"
+
+#: classes/tasmota_mapper.py:384
+msgid "White"
+msgstr "White"
+
+#: classes/tasmota_mapper.py:396
+msgid "Color"
+msgstr "Color"
+
+#: classes/tasmota_mapper.py:407
+msgid "Color temperature"
+msgstr "Color temperature"
+
+#: classes/tasmota_mapper.py:537 classes/tasmota_mapper.py:548 classes/tasmota_mapper.py:558
+#, python-brace-format
+msgid "Invalid color: {value!r}"
+msgstr "Invalid color: {value!r}"
+
+#: classes/tasmota_mapper.py:590
+#, python-brace-format
+msgid "Unsupported sensor capability: {capability!r}"
+msgstr "Unsupported sensor capability: {capability!r}"
+
+#: classes/tasmota_mapper.py:597
+#, python-brace-format
+msgid "Invalid switch value: {value!r}"
+msgstr "Invalid switch value: {value!r}"
+
+#: classes/tasmota_mapper.py:607
+#, python-brace-format
+msgid "Unsupported Tasmota command: {command!r}"
+msgstr "Unsupported Tasmota command: {command!r}"
+
