@@ -90,7 +90,35 @@
           "changelog": "Версия 0.1.0"
         }
       ]
+    },
+    {
+      "id": "xiaomi_miio",
+      "display_name": "Xiaomi MiIO",
+      "summary": "Local Xiaomi MiIO integration (mijia.vacuum.v1/v2) for UMNI Server",
+      "description": "# Xiaomi MiIO Plugin (UMNI Ecosystem)\n\nЛокальная интеграция пылесосов Xiaomi (`mijia.vacuum.v1` / `mijia.vacuum.v2`)\nчерез `python-miio` (MIoT, UDP 54321). Облако используется только для\nоднократного получения токена устройства внешним инструментом; в рантайме\nплагин работает локально.\n\n## Как работает\n\n- Сканирование: UDP-handshake по адресам из `scan_subnets` (по умолчанию —\n  `/24` default-route интерфейса). Для устройств, отдающих токен в handshake,\n  токен запоминается до регистрации и сохраняется в `device.meta` в шифрованном\n  виде. Для устройств со скрытым токеном устройство всё равно находится и\n  регистрируется с `auth_state=\"required\"`.\n- Привязка токена: `PUT /api/plugins/{plugin_id}/devices/{external_id}/token`\n  с `{\"token\": \"<32 hex>\"}`. Плагин проверяет токен локально, шифрует через\n  SDK (`client.encrypt`) и сохраняет в `device.meta[\"token\"]`. В `scan`-ответе\n  и логах токен не появляется.\n- Опрос: `python-miio` `G1Vacuum.status()`. Сенсоры: батарея, состояние, режим,\n  ошибка, скорость вентилятора, уровень воды, ресурс щёток/фильтра, площадь и\n  время уборки.\n- Управление: `cleaning` (старт/стоп), `go_home` (на базу), `fan_speed`,\n  `water_level`.\n\n## Конфигурация\n\n| Поле | Описание |\n|---|---|\n| `poll_interval` | Интервал опроса, сек (по умолчанию 30) |\n| `request_timeout` | Таймаут локального запроса, сек |\n| `offline_after` | Неудачных опросов до offline |\n| `scan_subnets` | CIDR через запятую; пусто — локальная `/24` |\n| `scan_workers` | Потоков UDP-сканирования |\n| `scan_timeout` | Таймаут UDP-проверки одного адреса |\n| `scan_max_hosts` | Максимум адресов за один скан |\n\n## Ограничения\n\n- Поддерживаются пылесосы `mijia.vacuum.v1` / `mijia.vacuum.v2` (G1).\n- Карта и зоны уборки в `python-miio` `G1Vacuum` не поддерживаются.\n- Токен устройства привязан к устройству; после перепривязки/сброса Wi-Fi его\n  нужно привязать заново.\n- Для установки плагина нужен доступ к pip-индексу или локальный wheel\n  `python-miio==0.5.12`.\n\n## Локальная разработка\n\nИсходники плагина живут в `umni-ecosystem-plugins/plugins/xiaomi_miio`.\nДля локальной проверки каталог копируется в\n`umni-ecosystem-backend/plugins/custom/xiaomi_miio` — это **dev-копия**\n(gitignored), а не источник истины. После изменений в репозитории плагинов\ndev-копию нужно синхронизировать и перезапустить плагин/backend.\n",
+      "author": "Mikhail Sazanov",
+      "homepage": "https://sazanof.ru",
+      "repository": "https://github.com/umni-su/umni-ecosystem-plugins/tree/main/plugins/xiaomi_miio",
+      "icon_url": "https://raw.githubusercontent.com/umni-su/umni-ecosystem-plugins/main/plugins/xiaomi_miio/logo.png",
+      "screenshots": [],
+      "tags": [
+        "integration",
+        "xiaomi",
+        "vacuum"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "api_version": 1,
+          "min_ecosystem_version": null,
+          "download_url": "https://github.com/umni-su/umni-ecosystem-plugins/releases/download/xiaomi_miio-v0.1.0/xiaomi_miio-0.1.0.zip",
+          "sha256": "063adf88f9cbc640d92c89ec6b9b3c22c7db85de1ed1163aa12ccb3c72f86697",
+          "size": 29660,
+          "published_at": "2026-12-23T18:26:30.367611+00:00",
+          "changelog": "Версия 0.1.0"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-12-23T18:21:42.309768+00:00"
+  "generated_at": "2026-12-23T18:26:30.357773+00:00"
 }
