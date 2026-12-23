@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "xiaomi_miio",
+  "display_name": "Xiaomi MiIO",
+  "version": "0.1.0",
+  "description": "Local Xiaomi MiIO integration (mijia.vacuum.v1/v2) for UMNI Server",
+  "author": "Mikhail Sazanov",
+  "url": "https://sazanof.ru",
+  "entrypoint": "xiaomi_miio_plugin.py:XiaomiMiioPlugin",
+  "api_version": 1,
+  "requirements": "requirements.txt",
+  "tags": ["integration", "xiaomi", "vacuum"]
+}
