@@ -63,7 +63,34 @@
           "changelog": "Версия 1.0.1"
         }
       ]
+    },
+    {
+      "id": "tasmota",
+      "display_name": "Tasmota",
+      "summary": "Tasmota HTTP API integration for UMNI Server (no MQTT)",
+      "description": "# Tasmota Plugin (UMNI Ecosystem)\n\nИнтеграция устройств с прошивкой Tasmota через штатный HTTP JSON API.\nMQTT не используется, сторонних зависимостей нет.\n\n## Как работает\n\n- Сканирование: параллельные HTTP-запросы `Status 0` по адресам указанных подсетей\n  (по умолчанию — `/24` default-route интерфейса; дополнительные подсети\n  перечисляются в `scan_subnets`). Устройство определяется по\n  `StatusNET.Mac`, в `external_id` сохраняется MAC.\n- Опрос: фоновый поток раз в `poll_interval` секунд запрашивает\n  `GET http://<ip>:<port>/cm?cmnd=Status%200` и обновляет сенсоры и `meta`.\n- Управление: `GET /cm?cmnd=<команда>`:\n  - реле: `Power` / `Power1..N` → `SWITCH`;\n  - свет: `Dimmer` → `BRIGHTNESS`, `White` → `BRIGHTNESS`,\n    `HSBColor`/`Color`/`Channel` → `COLOR_HEX`, `CT` → `COLOR_TEMP`;\n  - телеметрия `StatusSNS` (`Temperature`, `Humidity`, `Pressure`,\n    `Illuminance`, `CO2`, `Battery`, `ENERGY`, датчики и т.д.) — read-only сенсоры.\n\nOnline/offline выставляется по результатам HTTP-опроса: после `offline_after`\nнеудачных попыток подряд устройство переводится в offline.\n\n## Установка\n\n1. Установить плагин из репозитория плагинов или скопировать\n   `plugins/tasmota` в `plugins/custom/tasmota` backend.\n2. Активировать плагин и при необходимости задать конфигурацию:\n   - `scan_subnets` — например `192.168.1.0/24` (обязательно, если backend в\n     Docker bridge или нужна другая подсеть);\n   - `web_username` / `web_password` — если в Tasmota задан `WebPassword`;\n   - `poll_interval`, `offline_after`, `request_timeout`.\n3. Запустить сканирование: `POST /api/plugins/{plugin_id}/scan`.\n4. Зарегистрировать выбранные устройства: `POST /api/plugins/{plugin_id}/devices`\n   с `{\"external_id\": \"<MAC>\"}`.\n\n## Ограничения\n\n- Только IPv4 и HTTP (порт по умолчанию 80, меняется через `scan_ports`).\n- Один набор учётных данных Tasmota на все устройства.\n- Zigbee/BLE-устройства за шлюзом Tasmota отдельными устройствами не создаются —\n  доступны только поля, которые шлюз отдаёт в `StatusSNS`.\n- Опрос периодический (не push); события появляются после очередного `poll_interval`.\n- Для сканирования из Docker bridge требуется указать реальную LAN-подсеть в\n  `scan_subnets` и убедиться, что контейнер имеет сетевой доступ к устройствам.\n",
+      "author": "Mikhail Sazanov",
+      "homepage": "https://sazanof.ru",
+      "repository": "https://github.com/umni-su/umni-ecosystem-plugins/tree/main/plugins/tasmota",
+      "icon_url": "https://raw.githubusercontent.com/umni-su/umni-ecosystem-plugins/main/plugins/tasmota/logo.png",
+      "screenshots": [],
+      "tags": [
+        "integration",
+        "tasmota"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "api_version": 1,
+          "min_ecosystem_version": null,
+          "download_url": "https://github.com/umni-su/umni-ecosystem-plugins/releases/download/tasmota-v0.1.0/tasmota-0.1.0.zip",
+          "sha256": "62b3380d62bb07f089fa9eb359a56a9b032593313f60def8c6708e41af36502c",
+          "size": 43254,
+          "published_at": "2026-12-23T18:21:42.309972+00:00",
+          "changelog": "Версия 0.1.0"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-12-17T17:08:20.022351+00:00"
+  "generated_at": "2026-12-23T18:21:42.309768+00:00"
 }
