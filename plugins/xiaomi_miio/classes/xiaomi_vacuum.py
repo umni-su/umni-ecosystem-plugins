@@ -18,7 +18,7 @@ import re
 from typing import Any, Optional, Tuple
 
 from miio.exceptions import DeviceError, DeviceException
-from miio.integrations.vacuum.mijia.g1vacuum import (
+from miio.integrations.mijia.vacuum.g1vacuum import (
     G1FanSpeed,
     G1State,
     G1Vacuum,
