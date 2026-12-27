@@ -22,6 +22,14 @@ release flow are described in `README.md`. Russian is used in comments and docs.
 
 - Fill new `msgstr` entries in every catalog before committing; do not leave
   new strings empty or fuzzy.
+- **Encoding on Windows/PowerShell:** never pass Cyrillic through PowerShell
+  stdin into Python and never write `.po` files with `>`/`Out-File` — Windows
+  PowerShell 5.1 re-encodes the text (cp1251/ASCII) and the catalog silently
+  ends up with literal `??????`, which still compiles to `.mo` and shows as
+  question marks in the UI. Generate/patch catalogs and helper scripts as UTF-8
+  files (editor or write tool), run scripts from files, and verify the `.po`
+  contains real Cyrillic (assert Cyrillic characters / no `???` in `msgstr`)
+  before running `pybabel compile`.
 
 ## Local development copy
 
