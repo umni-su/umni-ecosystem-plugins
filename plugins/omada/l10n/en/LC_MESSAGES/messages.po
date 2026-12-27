@@ -1,0 +1,506 @@
+# English translations for Omada plugin.
+# Copyright (C) 2026 Mikhail Sazanov
+# This file is distributed under the same license as the project.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: omada 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-27 19:18+0300\n"
+"PO-Revision-Date: 2026-12-27 19:00+0000\n"
+"Last-Translator: Mikhail Sazanov\n"
+"Language: en\n"
+"Language-Team: en\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: omada_plugin.py:79
+msgid "Controller URL"
+msgstr "Controller URL"
+
+#: omada_plugin.py:81
+msgid ""
+"Omada Open API address from Credential details, e.g. "
+"https://192.168.1.10:8043 or https://euw1-omada-"
+"northbound.tplinkcloud.com"
+msgstr ""
+"Omada Open API address from Credential details, e.g. "
+"https://192.168.1.10:8043 or https://euw1-omada-"
+"northbound.tplinkcloud.com"
+
+#: omada_plugin.py:87
+msgid "Omada ID"
+msgstr "Omada ID"
+
+#: omada_plugin.py:88
+msgid "Omada ID shown in the Credential details"
+msgstr "Omada ID shown in the Credential details"
+
+#: omada_plugin.py:92
+msgid "Authentication mode"
+msgstr "Authentication mode"
+
+#: omada_plugin.py:94
+msgid "Client Credentials (Controller 6.3+) or API Key (Controller 6.4+)"
+msgstr "Client Credentials (Controller 6.3+) or API Key (Controller 6.4+)"
+
+#: omada_plugin.py:99
+msgid "Client ID"
+msgstr "Client ID"
+
+#: omada_plugin.py:100
+msgid "Client ID for Client Credentials mode"
+msgstr "Client ID for Client Credentials mode"
+
+#: omada_plugin.py:104
+msgid "Client Secret"
+msgstr "Client Secret"
+
+#: omada_plugin.py:105
+msgid "Client Secret for Client Credentials mode"
+msgstr "Client Secret for Client Credentials mode"
+
+#: omada_plugin.py:110
+msgid "API Key"
+msgstr "API Key"
+
+#: omada_plugin.py:111
+msgid "Static API Key (AK-...) for Controller 6.4+"
+msgstr "Static API Key (AK-...) for Controller 6.4+"
+
+#: omada_plugin.py:116
+msgid "Verify TLS certificate"
+msgstr "Verify TLS certificate"
+
+#: omada_plugin.py:118
+msgid ""
+"Enable for trusted certificates; disable for local controllers with self-"
+"signed certificates"
+msgstr ""
+"Enable for trusted certificates; disable for local controllers with self-"
+"signed certificates"
+
+#: omada_plugin.py:124
+msgid "Sites filter"
+msgstr "Sites filter"
+
+#: omada_plugin.py:126
+msgid "Comma-separated site IDs or names to monitor; empty means all sites"
+msgstr "Comma-separated site IDs or names to monitor; empty means all sites"
+
+#: omada_plugin.py:133
+msgid "Poll interval (seconds)"
+msgstr "Poll interval (seconds)"
+
+#: omada_plugin.py:134
+msgid "How often to read device status and sensor values"
+msgstr "How often to read device status and sensor values"
+
+#: omada_plugin.py:140
+msgid "AP details interval (seconds)"
+msgstr "AP details interval (seconds)"
+
+#: omada_plugin.py:142
+msgid "How often to read AP overview and radio details; 0 disables detail polling"
+msgstr "How often to read AP overview and radio details; 0 disables detail polling"
+
+#: omada_plugin.py:147
+msgid "Include clients"
+msgstr "Include clients"
+
+#: omada_plugin.py:149
+msgid "Scan and poll Wi-Fi clients as devices and add client signal stats to APs"
+msgstr "Scan and poll Wi-Fi clients as devices and add client signal stats to APs"
+
+#: omada_plugin.py:156
+msgid "Locate duration (seconds)"
+msgstr "Locate duration (seconds)"
+
+#: omada_plugin.py:157
+msgid "How long to keep device locate blinking before auto-off"
+msgstr "How long to keep device locate blinking before auto-off"
+
+#: omada_plugin.py:163
+msgid "Polls before offline"
+msgstr "Polls before offline"
+
+#: omada_plugin.py:164
+msgid "Consecutive missing polls before marking a device offline"
+msgstr "Consecutive missing polls before marking a device offline"
+
+#: omada_plugin.py:170
+msgid "HTTP timeout (seconds)"
+msgstr "HTTP timeout (seconds)"
+
+#: omada_plugin.py:171
+msgid "Timeout for a single Omada API request"
+msgstr "Timeout for a single Omada API request"
+
+#: omada_plugin.py:226
+#, python-brace-format
+msgid "Omada plugin {name} stopped"
+msgstr "Omada plugin {name} stopped"
+
+#: omada_plugin.py:304
+msgid "No Omada sites matched the configured site filter"
+msgstr "No Omada sites matched the configured site filter"
+
+#: omada_plugin.py:324
+msgid "Omada device"
+msgstr "Omada device"
+
+#: omada_plugin.py:357
+msgid "Wireless client"
+msgstr "Wireless client"
+
+#: omada_plugin.py:357
+msgid "Wired client"
+msgstr "Wired client"
+
+#: omada_plugin.py:412
+#, python-brace-format
+msgid "Omada scan devices failed (site={site}): {error}"
+msgstr "Omada scan devices failed (site={site}): {error}"
+
+#: omada_plugin.py:436
+#, python-brace-format
+msgid "Omada scan clients failed (site={site}): {error}"
+msgstr "Omada scan clients failed (site={site}): {error}"
+
+#: omada_plugin.py:458
+#, python-brace-format
+msgid "Omada scan failed: {error}"
+msgstr "Omada scan failed: {error}"
+
+#: omada_plugin.py:479
+#, python-brace-format
+msgid "Omada sensor reset failed (sensor={sensor_id}): {error}"
+msgstr "Omada sensor reset failed (sensor={sensor_id}): {error}"
+
+#: omada_plugin.py:510
+#, python-brace-format
+msgid "Omada reboot skipped (dev={external_id}): site is unknown"
+msgstr "Omada reboot skipped (dev={external_id}): site is unknown"
+
+#: omada_plugin.py:524
+#, python-brace-format
+msgid "Omada reboot failed (dev={external_id}): {error}"
+msgstr "Omada reboot failed (dev={external_id}): {error}"
+
+#: omada_plugin.py:538
+#, python-brace-format
+msgid "Omada reboot requested (dev={external_id})"
+msgstr "Omada reboot requested (dev={external_id})"
+
+#: omada_plugin.py:556
+#, python-brace-format
+msgid "Omada locate skipped (dev={external_id}): site is unknown"
+msgstr "Omada locate skipped (dev={external_id}): site is unknown"
+
+#: omada_plugin.py:569 omada_plugin.py:603
+#, python-brace-format
+msgid "Omada locate failed (dev={external_id}): {error}"
+msgstr "Omada locate failed (dev={external_id}): {error}"
+
+#: omada_plugin.py:586
+#, python-brace-format
+msgid "Omada locate stop failed (dev={external_id}): {error}"
+msgstr "Omada locate stop failed (dev={external_id}): {error}"
+
+#: omada_plugin.py:661
+#, python-brace-format
+msgid "Omada locate auto-off failed (dev={external_id}): {error}"
+msgstr "Omada locate auto-off failed (dev={external_id}): {error}"
+
+#: omada_plugin.py:676
+#, python-brace-format
+msgid "Omada poll error: {error}"
+msgstr "Omada poll error: {error}"
+
+#: omada_plugin.py:680
+msgid "Omada poll worker stopped"
+msgstr "Omada poll worker stopped"
+
+#: omada_plugin.py:705
+#, python-brace-format
+msgid "Omada poll failed: {error}"
+msgstr "Omada poll failed: {error}"
+
+#: omada_plugin.py:762
+#, python-brace-format
+msgid "Omada device skipped (dev={external_id}): site is unknown"
+msgstr "Omada device skipped (dev={external_id}): site is unknown"
+
+#: omada_plugin.py:843
+#, python-brace-format
+msgid "Omada poll device error (dev={external_id}): {error}"
+msgstr "Omada poll device error (dev={external_id}): {error}"
+
+#: omada_plugin.py:922
+#, python-brace-format
+msgid "Omada AP info failed (dev={external_id}): {error}"
+msgstr "Omada AP info failed (dev={external_id}): {error}"
+
+#: omada_plugin.py:936
+#, python-brace-format
+msgid "Omada AP radios failed (dev={external_id}): {error}"
+msgstr "Omada AP radios failed (dev={external_id}): {error}"
+
+#: omada_plugin.py:1033
+#, python-brace-format
+msgid "Omada meta update failed (dev={external_id}): {error}"
+msgstr "Omada meta update failed (dev={external_id}): {error}"
+
+#: omada_plugin.py:1061
+#, python-brace-format
+msgid "Omada network interface save failed (dev={external_id}): {error}"
+msgstr "Omada network interface save failed (dev={external_id}): {error}"
+
+#: omada_plugin.py:1091
+#, python-brace-format
+msgid "Omada upsert_sensor failed (dev={external_id}, cap={capability}): {error}"
+msgstr "Omada upsert_sensor failed (dev={external_id}, cap={capability}): {error}"
+
+#: omada_plugin.py:1119
+#, python-brace-format
+msgid ""
+"Omada update_sensor_value failed (dev={external_id}, cap={capability}): "
+"{error}"
+msgstr ""
+"Omada update_sensor_value failed (dev={external_id}, cap={capability}): "
+"{error}"
+
+#: omada_plugin.py:1142
+#, python-brace-format
+msgid "Omada remove_sensors failed (dev={external_id}): {error}"
+msgstr "Omada remove_sensors failed (dev={external_id}): {error}"
+
+#: omada_plugin.py:1167
+#, python-brace-format
+msgid "Omada device missing (dev={external_id}, attempts={attempts})"
+msgstr "Omada device missing (dev={external_id}, attempts={attempts})"
+
+#: omada_plugin.py:1183
+#, python-brace-format
+msgid "Omada set_online failed (dev={external_id}): {error}"
+msgstr "Omada set_online failed (dev={external_id}): {error}"
+
+#: omada_plugin.py:1198
+#, python-brace-format
+msgid "Omada set_offline failed (dev={external_id}): {error}"
+msgstr "Omada set_offline failed (dev={external_id}): {error}"
+
+#: classes/omada_client.py:132
+msgid "Invalid Omada Client ID or Client Secret"
+msgstr "Invalid Omada Client ID or Client Secret"
+
+#: classes/omada_client.py:134
+msgid "Omada access token is invalid or expired"
+msgstr "Omada access token is invalid or expired"
+
+#: classes/omada_client.py:136
+msgid "Omada API key is invalid or expired"
+msgstr "Omada API key is invalid or expired"
+
+#: classes/omada_client.py:138 classes/omada_client.py:396
+msgid "The Omada Credential has insufficient permissions"
+msgstr "The Omada Credential has insufficient permissions"
+
+#: classes/omada_client.py:140 classes/omada_client.py:388
+msgid "Omada rate limit exceeded, try again later"
+msgstr "Omada rate limit exceeded, try again later"
+
+#: classes/omada_client.py:143 classes/omada_client.py:405
+#: classes/omada_client.py:411
+#, python-brace-format
+msgid "Omada API error {code}: {detail}"
+msgstr "Omada API error {code}: {detail}"
+
+#: classes/omada_client.py:172
+msgid "Omada controller URL is not configured"
+msgstr "Omada controller URL is not configured"
+
+#: classes/omada_client.py:175
+msgid "Omada controller URL must start with http:// or https://"
+msgstr "Omada controller URL must start with http:// or https://"
+
+#: classes/omada_client.py:180
+msgid "Omada ID is not configured"
+msgstr "Omada ID is not configured"
+
+#: classes/omada_client.py:193
+msgid "API Key is not configured"
+msgstr "API Key is not configured"
+
+#: classes/omada_client.py:197
+msgid "Client ID and Client Secret are not configured"
+msgstr "Client ID and Client Secret are not configured"
+
+#: classes/omada_client.py:249 classes/omada_client.py:252
+msgid "Omada did not return an access token"
+msgstr "Omada did not return an access token"
+
+#: classes/omada_client.py:310
+#, python-brace-format
+msgid "Cannot connect to Omada controller: {error}"
+msgstr "Cannot connect to Omada controller: {error}"
+
+#: classes/omada_client.py:375
+#, python-brace-format
+msgid "Omada authorization failed: {detail}"
+msgstr "Omada authorization failed: {detail}"
+
+#: classes/omada_mapper.py:344 classes/omada_mapper.py:352
+#, python-brace-format
+msgid "Channel ({band})"
+msgstr "Channel ({band})"
+
+#: classes/omada_mapper.py:362
+#, python-brace-format
+msgid "Bandwidth ({band})"
+msgstr "Bandwidth ({band})"
+#: classes/omada_mapper.py:372
+#, python-brace-format
+msgid "TX power ({band})"
+msgstr "TX power ({band})"
+
+#: classes/omada_mapper.py:383
+#, python-brace-format
+msgid "Max TX rate ({band})"
+msgstr "Max TX rate ({band})"
+
+#: classes/omada_mapper.py:390
+#, python-brace-format
+msgid "TX utilization ({band})"
+msgstr "TX utilization ({band})"
+
+#: classes/omada_mapper.py:391
+#, python-brace-format
+msgid "RX utilization ({band})"
+msgstr "RX utilization ({band})"
+
+#: classes/omada_mapper.py:392
+#, python-brace-format
+msgid "Interference ({band})"
+msgstr "Interference ({band})"
+
+#: classes/omada_mapper.py:393
+#, python-brace-format
+msgid "Busy utilization ({band})"
+msgstr "Busy utilization ({band})"
+
+#: classes/omada_mapper.py:428
+msgid "Uplink RSSI"
+msgstr "Uplink RSSI"
+
+#: classes/omada_mapper.py:438
+msgid "Uplink SNR"
+msgstr "Uplink SNR"
+
+#: classes/omada_mapper.py:448
+msgid "Uplink AP"
+msgstr "Uplink AP"
+
+#: classes/omada_mapper.py:462
+msgid "Connected clients"
+msgstr "Connected clients"
+
+#: classes/omada_mapper.py:471
+msgid "Average client signal"
+msgstr "Average client signal"
+
+#: classes/omada_mapper.py:481
+msgid "Average client RSSI"
+msgstr "Average client RSSI"
+
+#: classes/omada_mapper.py:491
+msgid "Worst client RSSI"
+msgstr "Worst client RSSI"
+
+#: classes/omada_mapper.py:518
+msgid "CPU utilization"
+msgstr "CPU utilization"
+
+#: classes/omada_mapper.py:533
+msgid "Memory utilization"
+msgstr "Memory utilization"
+
+#: classes/omada_mapper.py:548 classes/omada_mapper.py:600
+msgid "Uptime"
+msgstr "Uptime"
+
+#: classes/omada_mapper.py:562
+msgid "Reboot"
+msgstr "Reboot"
+
+#: classes/omada_mapper.py:580
+msgid "Connection"
+msgstr "Connection"
+
+#: classes/omada_mapper.py:581
+msgid "Wireless"
+msgstr "Wireless"
+
+#: classes/omada_mapper.py:581
+msgid "Wired"
+msgstr "Wired"
+
+#: classes/omada_mapper.py:590
+msgid "IP address"
+msgstr "IP address"
+
+#: classes/omada_mapper.py:612
+msgid "Signal level"
+msgstr "Signal level"
+
+#: classes/omada_mapper.py:623
+msgid "RSSI"
+msgstr "RSSI"
+
+#: classes/omada_mapper.py:634
+msgid "SNR"
+msgstr "SNR"
+
+#: classes/omada_mapper.py:645
+msgid "SSID"
+msgstr "SSID"
+
+#: classes/omada_mapper.py:655
+msgid "Access point"
+msgstr "Access point"
+
+#: classes/omada_mapper.py:665
+msgid "Band"
+msgstr "Band"
+
+#: classes/omada_mapper.py:675
+msgid "Channel"
+msgstr "Channel"
+
+#: classes/omada_mapper.py:685
+msgid "Wi-Fi mode"
+msgstr "Wi-Fi mode"
+
+#: classes/omada_mapper.py:695
+msgid "RX rate"
+msgstr "RX rate"
+
+#: classes/omada_mapper.py:706
+msgid "TX rate"
+msgstr "TX rate"
+
+#: classes/omada_mapper.py:719
+msgid "Connected device"
+msgstr "Connected device"
+
+#: classes/omada_mapper.py:729
+msgid "Port"
+msgstr "Port"
+
+#: classes/omada_mapper.py:739
+msgid "VLAN"
+msgstr "VLAN"
+

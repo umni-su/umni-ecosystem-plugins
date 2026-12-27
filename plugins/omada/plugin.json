@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "id": "omada",
+  "display_name": "TP-Link Omada",
+  "version": "0.1.0",
+  "description": "TP-Link Omada controller Open API integration for UMNI Server",
+  "author": "Mikhail Sazanov",
+  "url": "https://sazanof.ru",
+  "entrypoint": "omada_plugin.py:OmadaPlugin",
+  "api_version": 1,
+  "tags": ["integration", "omada", "tplink"]
+}
